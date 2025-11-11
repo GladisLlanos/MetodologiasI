@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.db
+*.cache
+*.log
+
+# Build results
+bin/
+obj/
+*.dll
+*.exe
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+
+# Others
+*.vsidx
+*.pidb
+*.pdb
